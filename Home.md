@@ -1,0 +1,2 @@
+Welcome to the Loving Nation Organisation NGO wiki!
+The Organisation is working on developing more NGO in South Africa to help Grandparents who are unable to take care of themselve,every community across South Africa must have NGOs.Many grandparents lives alone and some lives which grandchildren.The Loving Nation Organisation is developing a project to take care grandparents at home or at any NGO across the country to insure their safety.
